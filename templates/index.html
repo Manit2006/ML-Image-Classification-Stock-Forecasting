@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+  <head>
+    <title>AI Dashboard</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="sidebar">
+      <h2>AI Tools</h2>
+      <form method="get" action="/">
+        <button type="submit">🏠 Home</button>
+      </form>
+    </div>
+
+    <div class="main">
+      <h1>AI Prediction Dashboard</h1>
+      <p>Select a task below</p>
+
+      <div class="cards">
+        <!-- Cat Dog -->
+        <div class="card">
+          <h3>🐱🐶 Cat vs Dog</h3>
+          <form
+            action="/predict_image"
+            method="post"
+            enctype="multipart/form-data"
+          >
+            <input type="file" name="image" required />
+            <button type="submit">Predict</button>
+          </form>
+          {% if image_result %}
+          <p class="result">{{ image_result }}</p>
+          {% endif %}
+        </div>
+
+        <!-- Stock -->
+        <div class="card">
+          <h3>📈 Stock Prediction</h3>
+          <form action="/predict_stock" method="post">
+            <button type="submit">Predict Next Price</button>
+          </form>
+          {% if stock_result %}
+          <ul>
+            {% for value in stock_result %}
+            <li>{{ value }}</li>
+            {% endfor %}
+          </ul>
+          {% endif %} {% if stock_graph %}
+          <img
+            src="{{ url_for('static', filename='stock_plot.png') }}"
+            width="600"
+          />
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
