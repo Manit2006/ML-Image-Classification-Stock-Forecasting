@@ -23,17 +23,17 @@
 
 
 **🛠️ Technologies & Libraries Used**
-        | Technology         | Purpose                           |
-        | ------------------ | --------------------------------- |
-        | Python             | Core programming language         |
-        | TensorFlow / Keras | Deep learning models (CNN & LSTM) |
-        | OpenCV             | Image preprocessing               |
-        | NumPy              | Numerical operations              |
-        | Pandas             | Data handling                     |
-        | Scikit-learn       | Scaling & regression              |
-        | Matplotlib         | Graph visualization               |
-        | Flask              | Backend web framework             |
-        | HTML / CSS         | Frontend UI                       |
+| Technology         | Purpose                           |
+| ------------------ | --------------------------------- |
+| Python             | Core programming language         |
+| TensorFlow / Keras | Deep learning models (CNN & LSTM) |
+| OpenCV             | Image preprocessing               |
+| NumPy              | Numerical operations              |
+| Pandas             | Data handling                     |
+| Scikit-learn       | Scaling & regression              |
+| Matplotlib         | Graph visualization               |
+| Flask              | Backend web framework             |
+| HTML / CSS         | Frontend UI                       |
 
 
 
